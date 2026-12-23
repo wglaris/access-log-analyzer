@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "records": 16,
+    "accepted": 13,
+    "rejected": 3
+  },
+  "window_minutes": 5,
+  "invalid_records": [
+    {
+      "index": 13,
+      "record": [
+        0,
+        "Lobby",
+        "ACCESS_GRANTED",
+        "badge-999"
+      ],
+      "reason": "time must be a positive integer number of minutes"
+    },
+    {
+      "index": 14,
+      "record": [
+        720,
+        "",
+        "DOOR_OPEN",
+        ""
+      ],
+      "reason": "location must be a non-empty string"
+    },
+    {
+      "index": 15,
+      "record": [
+        721,
+        "Lobby",
+        "ACCESS_DENIED",
+        "x"
+      ],
+      "reason": "access events require a credential identifier of at least four characters"
+    }
+  ],
+  "first_successful_access": {
+    "Archive": {
+      "time": 610,
+      "credential_identifier": "badge-204"
+    },
+    "Lobby": {
+      "time": 540,
+      "credential_identifier": "badge-101"
+    }
+  },
+  "timelines": {
+    "Archive": [
+      "600: ACCESS_DENIED badge-201",
+      "600: ACCESS_DENIED badge-201",
+      "601: ACCESS_DENIED badge-202",
+      "601: ACCESS_DENIED badge-202",
+      "602: ACCESS_DENIED badge-203",
+      "610: ACCESS_GRANTED badge-204"
+    ],
+    "Lobby": [
+      "540: ACCESS_GRANTED badge-101",
+      "540: ACCESS_GRANTED badge-102",
+      "541: DOOR_OPEN",
+      "550: DOOR_CLOSED"
+    ],
+    "Store": [
+      "700: ACCESS_DENIED badge-301",
+      "701: ACCESS_DENIED badge-301",
+      "702: ACCESS_DENIED badge-301"
+    ]
+  },
+  "flagged_locations": [
+    "Archive"
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  [550, "Lobby", "DOOR_CLOSED", ""],
+  [540, "Lobby", "ACCESS_GRANTED", "badge-101"],
+  [541, "Lobby", "DOOR_OPEN", ""],
+  [540, "Lobby", "ACCESS_GRANTED", "badge-102"],
+  [602, "Archive", "ACCESS_DENIED", "badge-203"],
+  [600, "Archive", "ACCESS_DENIED", "badge-201"],
+  [600, "Archive", "ACCESS_DENIED", "badge-201"],
+  [601, "Archive", "ACCESS_DENIED", "badge-202"],
+  [601, "Archive", "ACCESS_DENIED", "badge-202"],
+  [610, "Archive", "ACCESS_GRANTED", "badge-204"],
+  [700, "Store", "ACCESS_DENIED", "badge-301"],
+  [701, "Store", "ACCESS_DENIED", "badge-301"],
+  [702, "Store", "ACCESS_DENIED", "badge-301"],
+  [0, "Lobby", "ACCESS_GRANTED", "badge-999"],
+  [720, "", "DOOR_OPEN", ""],
+  [721, "Lobby", "ACCESS_DENIED", "x"]
+]
